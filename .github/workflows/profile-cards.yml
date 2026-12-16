@@ -1,0 +1,56 @@
+name: profile cards
+
+on:
+  schedule:
+    # 05:10 UTC every day — new squares appear while you sleep
+    - cron: '10 5 * * *'
+  workflow_dispatch:
+  push:
+    paths:
+      - 'profile/**'
+      - '!profile/cards/**'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-cards
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+
+      - name: Install
+        run: npm ci
+
+      - name: Fetch real numbers
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_LOGIN: ${{ github.repository_owner }}
+        run: node profile/fetch.mjs
+
+      - name: Render cards
+        run: node profile/render.mjs
+
+      - name: Commit only if something changed
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if [ -n "$(git status --porcelain -- profile/cards README.md)" ]; then
+            git add profile/cards README.md
+            git commit -m 'chore(cards): refresh contribution squares'
+            git push
+          else
+            echo 'cards are unchanged, nothing to commit'
+          fi

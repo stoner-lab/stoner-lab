@@ -1,0 +1,21 @@
+{
+  "name": "github-profile-squares",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GitHub profile README made of contribution squares — animated SVG cards rendered from config.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "build": "node profile/fetch.mjs && node profile/render.mjs",
+    "preview": "node scripts/preview-server.mjs"
+  },
+  "dependencies": {
+    "sharp": "0.35.6",
+    "simple-icons": "16.41.0",
+    "subset-font": "2.10.0"
+  }
+}

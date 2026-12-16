@@ -1,0 +1,83 @@
+{
+  "$comment": "The only file you edit. Everything the cards show comes from here (plus fetched data in profile/data/github.json).",
+  "username": "stoner-lab",
+  "identity": {
+    "shortName": "DUY",
+    "fullName": "Nguyen The Duy",
+    "role": "Student, ETU LETI",
+    "location": "Vietnam",
+    "about": [
+      {
+        "message": "otchet: measure page fill instead of eyeballing the margins",
+        "date": "2026-12-09"
+      },
+      {
+        "message": "otchet: cover geometry measured from the blank itself",
+        "date": "2026-11-28"
+      },
+      {
+        "message": "otchet: docx helpers, validate the file before handing in",
+        "date": "2026-11-21"
+      },
+      {
+        "message": "otchet: selftest fixtures for the whole docx pipeline",
+        "date": "2026-11-21"
+      }
+    ],
+    "stack": [
+      "JavaScript",
+      "TypeScript",
+      "Python",
+      "Node.js",
+      "HTML",
+      "CSS",
+      "Git",
+      "Playwright"
+    ]
+  },
+  "avatarCrop": {
+    "left": 250,
+    "top": 60,
+    "width": 760,
+    "height": 760
+  },
+  "projects": [
+    {
+      "name": "hanzi",
+      "href": "https://hanzi.stonerduy.com",
+      "path": "hanzi.stonerduy.com",
+      "description": "Hanzi lookup: pinyin, Sino-Vietnamese, radical, stroke count and stroke order for 9,565 characters.",
+      "language": "JavaScript",
+      "tags": [
+        "hanzi",
+        "dictionary",
+        "cloudflare"
+      ]
+    },
+    {
+      "name": "otchet",
+      "href": "https://github.com/stoner-lab/otchet-skill",
+      "path": "stoner-lab/otchet-skill",
+      "description": "Agent skill that builds a Russian coursework report end to end: cover, TOC, figures, DOCX plus PDF, then self-checks it.",
+      "language": "Python",
+      "tags": [
+        "skill",
+        "docx",
+        "pdf"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "href": "https://github.com/stoner-lab",
+      "icon": "github"
+    },
+    {
+      "label": "Email",
+      "href": "mailto:stonerduy@gmail.com",
+      "icon": "gmail"
+    }
+  ],
+  "avatarMode": "mask"
+}

@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>profile cards — local preview</title>
+<style>
+  :root {
+    --page: #f2ede9;
+    --ink: #1e0b0c;
+    --muted: #7a5e5a;
+    --panel: transparent;
+    --col: 896px; /* GitHub README body width */
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 40px 24px 80px;
+    background: var(--page);
+    color: var(--ink);
+    font: 14px/1.5 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  .wrap { max-width: var(--col); margin: 0 auto; }
+  h1 { font-size: 18px; margin: 0 0 6px; letter-spacing: .01em; }
+  p.lead { margin: 0 0 32px; color: var(--muted); max-width: 62ch; }
+  .panel {
+    --ink: var(--t-ink);
+    --muted: var(--t-muted);
+    margin: 0 0 40px;
+    padding: 24px;
+    border-radius: 14px;
+    background: var(--t-bg);
+    color: var(--t-ink);
+    box-shadow: 0 0 0 1px var(--t-border) inset;
+  }
+  .panel.light { --t-bg: #fbf3ec; --t-ink: #1e0b0c; --t-muted: #7a5e5a; --t-border: #ead3cc; }
+  .panel.dark  { --t-bg: #140a0b; --t-ink: #fbf3ec; --t-muted: #a98f8b; --t-border: #2e1a1c; }
+  .panel h2 {
+    font-size: 12px; text-transform: uppercase; letter-spacing: .16em;
+    color: var(--muted); margin: 0 0 20px; font-weight: 500;
+  }
+  .row { display: flex; flex-wrap: wrap; gap: 2%; margin: 0 0 14px; }
+  .row img { display: block; height: auto; }
+  .w100 { width: 100%; }
+  .w49 { width: 49%; }
+  .w23 { width: 23%; }
+  .row.single { gap: 0; }
+  .note { color: var(--muted); font-size: 12px; margin: 0 0 10px; }
+  footer { color: var(--muted); font-size: 12px; }
+  code { font-size: 12.5px; }
+  .intrinsic { margin: 0 0 14px; overflow-x: auto; }
+  .intrinsic img { display: block; max-width: none; height: auto; margin-bottom: 10px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>profile cards — local preview</h1>
+  <p class="lead">
+    Every card the renderer writes, in both themes, at the same widths the README uses:
+    full-width cards at <code>100%</code>, stats/languages and projects at <code>49%</code>,
+    link buttons at <code>23%</code>. Theme containers are pinned to the light and dark
+    card colours so you can compare the two ramps side by side.
+  </p>
+
+  <section class="panel light">
+    <h2>light theme</h2>
+    <div class="row single"><img class="w100" src="profile/cards/header-light.svg" alt="Header card, light" width="1280" height="420"></div>
+    <div class="row single"><img class="w100" src="profile/cards/about-light.svg" alt="About card, light" width="1280" height="332"></div>
+    <div class="row single"><img class="w100" src="profile/cards/stack-light.svg" alt="Stack card, light" width="1280" height="280"></div>
+    <div class="row">
+      <img class="w49" src="profile/cards/stats-light.svg" alt="Stats card, light" width="630" height="330">
+      <img class="w49" src="profile/cards/languages-light.svg" alt="Languages card, light" width="630" height="330">
+    </div>
+    <div class="row single"><img class="w100" src="profile/cards/streak-light.svg" alt="Streak card, light" width="1280" height="330"></div>
+    <div class="row single"><img class="w100" src="profile/cards/projects-heading-light.svg" alt="Projects heading, light" width="1280" height="120"></div>
+    <div class="row">
+      <img class="w49" src="profile/cards/project-1-light.svg" alt="Project 1, light" width="630" height="222">
+      <img class="w49" src="profile/cards/project-2-light.svg" alt="Project 2, light" width="630" height="222">
+    </div>
+    <div class="row">
+      <img class="w49" src="profile/cards/project-3-light.svg" alt="Project 3, light" width="630" height="222">
+      <img class="w49" src="profile/cards/project-4-light.svg" alt="Project 4, light" width="630" height="222">
+    </div>
+    <div class="row">
+      <img class="w23" src="profile/cards/link-1-light.svg" alt="Link 1, light" width="630" height="150">
+      <img class="w23" src="profile/cards/link-2-light.svg" alt="Link 2, light" width="630" height="150">
+      <img class="w23" src="profile/cards/link-3-light.svg" alt="Link 3, light" width="630" height="150">
+      <img class="w23" src="profile/cards/link-4-light.svg" alt="Link 4, light" width="630" height="150">
+    </div>
+    <div class="row single"><img class="w100" src="profile/cards/footer-light.svg" alt="Footer card, light" width="1280" height="170"></div>
+  </section>
+
+  <section class="panel dark">
+    <h2>dark theme</h2>
+    <div class="row single"><img class="w100" src="profile/cards/header-dark.svg" alt="Header card, dark" width="1280" height="420"></div>
+    <div class="row single"><img class="w100" src="profile/cards/about-dark.svg" alt="About card, dark" width="1280" height="332"></div>
+    <div class="row single"><img class="w100" src="profile/cards/stack-dark.svg" alt="Stack card, dark" width="1280" height="280"></div>
+    <div class="row">
+      <img class="w49" src="profile/cards/stats-dark.svg" alt="Stats card, dark" width="630" height="330">
+      <img class="w49" src="profile/cards/languages-dark.svg" alt="Languages card, dark" width="630" height="330">
+    </div>
+    <div class="row single"><img class="w100" src="profile/cards/streak-dark.svg" alt="Streak card, dark" width="1280" height="330"></div>
+    <div class="row single"><img class="w100" src="profile/cards/projects-heading-dark.svg" alt="Projects heading, dark" width="1280" height="120"></div>
+    <div class="row">
+      <img class="w49" src="profile/cards/project-1-dark.svg" alt="Project 1, dark" width="630" height="222">
+      <img class="w49" src="profile/cards/project-2-dark.svg" alt="Project 2, dark" width="630" height="222">
+    </div>
+    <div class="row">
+      <img class="w49" src="profile/cards/project-3-dark.svg" alt="Project 3, dark" width="630" height="222">
+      <img class="w49" src="profile/cards/project-4-dark.svg" alt="Project 4, dark" width="630" height="222">
+    </div>
+    <div class="row">
+      <img class="w23" src="profile/cards/link-1-dark.svg" alt="Link 1, dark" width="630" height="150">
+      <img class="w23" src="profile/cards/link-2-dark.svg" alt="Link 2, dark" width="630" height="150">
+      <img class="w23" src="profile/cards/link-3-dark.svg" alt="Link 3, dark" width="630" height="150">
+      <img class="w23" src="profile/cards/link-4-dark.svg" alt="Link 4, dark" width="630" height="150">
+    </div>
+    <div class="row single"><img class="w100" src="profile/cards/footer-dark.svg" alt="Footer card, dark" width="1280" height="170"></div>
+  </section>
+
+  <section class="panel light">
+    <h2>intrinsic size (1:1, scrolls sideways)</h2>
+    <p class="note">Same files at their native pixel width — this is what a retina screen actually paints.</p>
+    <div class="intrinsic">
+      <img src="profile/cards/header-light.svg" alt="Header card at native size" width="1280" height="420">
+      <img src="profile/cards/stats-light.svg" alt="Stats card at native size" width="630" height="330">
+      <img src="profile/cards/link-1-light.svg" alt="Link card at native size" width="630" height="150">
+    </div>
+  </section>
+
+  <footer>
+    Served from the repo root: <code>npm run preview</code> (or <code>python -m http.server 8080</code>).
+    Cards loop every 12s; with <code>prefers-reduced-motion: reduce</code> enabled in your OS they
+    should sit still on the finished state.
+  </footer>
+</div>
+</body>
+</html>
