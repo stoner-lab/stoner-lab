@@ -1307,18 +1307,6 @@ function buildReadme(cfg, data, sample) {
 
   out.push(`# ${who}`);
   out.push('');
-  out.push('Everything below is an animated SVG made of contribution squares. No JavaScript, no');
-  out.push('hover states, no external assets — each card carries its own CSS keyframes and its own');
-  out.push('subset of JetBrains Mono as base64. Cards loop every 12s and hold the finished state');
-  out.push('for most of the cycle; `prefers-reduced-motion: reduce` shows the finished card only.');
-  out.push('');
-  if (sample) {
-    out.push('> **Sample data.** `profile/data/github.json` does not exist yet, so the stats,');
-    out.push('> languages and streak cards are drawn from bundled sample numbers and labelled');
-    out.push('> “Sample data”. Run `npm run fetch` with a `GITHUB_TOKEN` to replace them with real');
-    out.push('> numbers, then `npm run render`.');
-    out.push('');
-  }
   out.push(picture('header', `${who} — face and name drawn as a grid of contribution squares`, '100%'));
   out.push('');
   out.push(picture('about', 'git log --graph of the last four things I shipped', '100%'));
@@ -1357,14 +1345,6 @@ function buildReadme(cfg, data, sample) {
   );
   out.push('');
   out.push(picture('footer', 'git push origin main — everything up-to-date', '100%'));
-  out.push('');
-  out.push('---');
-  out.push('');
-  out.push(
-    `<sub>Built from \`profile/config.json\`${
-      sample ? ' and bundled sample data' : ' and fetched GitHub data'
-    } — edit that file, run \`npm run render\`, commit. Cards refresh daily in CI.</sub>`
-  );
   out.push('');
   return out.join('\n');
 }

@@ -1,10 +1,5 @@
 # Nguyen The Duy
 
-Everything below is an animated SVG made of contribution squares. No JavaScript, no
-hover states, no external assets — each card carries its own CSS keyframes and its own
-subset of JetBrains Mono as base64. Cards loop every 12s and hold the finished state
-for most of the cycle; `prefers-reduced-motion: reduce` shows the finished card only.
-
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg"><img src="profile/cards/header-light.svg" alt="Nguyen The Duy — face and name drawn as a grid of contribution squares" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg"><img src="profile/cards/about-light.svg" alt="git log --graph of the last four things I shipped" width="100%"></picture>
@@ -22,7 +17,3 @@ for most of the cycle; `prefers-reduced-motion: reduce` shows the finished card 
 <a href="https://github.com/stoner-lab"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-1-light.svg"><img src="profile/cards/link-1-light.svg" alt="GitHub" width="23%"></picture></a> <a href="mailto:stonerduy@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-2-light.svg"><img src="profile/cards/link-2-light.svg" alt="Email" width="23%"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/footer-light.svg"><img src="profile/cards/footer-light.svg" alt="git push origin main — everything up-to-date" width="100%"></picture>
-
----
-
-<sub>Built from `profile/config.json` and fetched GitHub data — edit that file, run `npm run render`, commit. Cards refresh daily in CI.</sub>
