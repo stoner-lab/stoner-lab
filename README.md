@@ -5,11 +5,6 @@ hover states, no external assets — each card carries its own CSS keyframes and
 subset of JetBrains Mono as base64. Cards loop every 12s and hold the finished state
 for most of the cycle; `prefers-reduced-motion: reduce` shows the finished card only.
 
-> **Sample data.** `profile/data/github.json` does not exist yet, so the stats,
-> languages and streak cards are drawn from bundled sample numbers and labelled
-> “Sample data”. Run `npm run fetch` with a `GITHUB_TOKEN` to replace them with real
-> numbers, then `npm run render`.
-
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg"><img src="profile/cards/header-light.svg" alt="Nguyen The Duy — face and name drawn as a grid of contribution squares" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg"><img src="profile/cards/about-light.svg" alt="git log --graph of the last four things I shipped" width="100%"></picture>
@@ -30,4 +25,4 @@ for most of the cycle; `prefers-reduced-motion: reduce` shows the finished card 
 
 ---
 
-<sub>Built from `profile/config.json` and bundled sample data — edit that file, run `npm run render`, commit. Cards refresh daily in CI.</sub>
+<sub>Built from `profile/config.json` and fetched GitHub data — edit that file, run `npm run render`, commit. Cards refresh daily in CI.</sub>
